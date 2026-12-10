@@ -1,9 +1,3 @@
-# My name is Thomas Wu.
-# Today is happy day, of course.
-# I wish you can keep going with happiness and positive attitude.
-# Clean:Ctrl + Alt + Shift + l
-
-
 '''
 import os
 import warnings
