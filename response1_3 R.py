@@ -1,13 +1,3 @@
-# -*- coding: utf-8 -*-
-'''
-Revised response1_3.py (indentation on line 43 corrected):
-1. Automatically clean the 999 / -999 placeholders in Pe Number and Comp_Ratio_D;
-2. Perform balanced stratified group splitting by Group (experimental ID Number, membrane-condition blocks, and study groups)
-   (Ensure that the same Number / Group never spans both training and test sets);
-3. Fully reproduce and validate Table S5.
-'''
-
-
 import warnings
 warnings.filterwarnings("ignore")
 
