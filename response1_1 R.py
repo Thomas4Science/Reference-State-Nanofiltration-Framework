@@ -1,12 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Tue Dec  8 16:58:41 2026
-
-@author: DGLG
-"""
-
-
-
 import os
 import warnings
 import numpy as np
